@@ -1,0 +1,10 @@
+{
+  // Example snippet only.
+  // sessions_send is denied over /tools/invoke by default.
+  // To allow the HTTP watchdog sender to work, you would need a gateway config override like this:
+  "gateway": {
+    "tools": {
+      "allow": ["sessions_send"]
+    }
+  }
+}

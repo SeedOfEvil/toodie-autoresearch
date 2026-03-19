@@ -1,0 +1,17 @@
+iteration	status	area	description
+001	keep	movement	added coyote-time, jump buffering, short-hop release, and landing dust polish
+002	keep	boss-ui	added centered boss tell banners for leap/charge/slam/blink specials
+003	keep	flow	added lightweight run-progress HUD bar/percent readout
+004	keep	combat-boss-ui	added player damage vignette/loss popup plus boss enrage + special-charge HUD feedback
+005	keep	boss-readability	added explicit first-enrage announce feedback with tell/toast/flash/shake/audio
+006	keep	ui-flow	updated page HUD control copy and added responsive top-panel wrapping for narrower screens
+007	keep	combat-boss-readability	added hurt-recovery HUD plus world telegraphs for boss leap/charge/blink specials
+008	keep	combat-feedback	added floating sword damage numbers for enemies and minibosses
+001	keep	combat	buffered late slash inputs into chained follow-up swings so sword presses near recovery are not dropped
+002	keep	ui	added a visible dash cooldown bar plus timer text for clearer dash readiness
+003	keep	boss-ui	replaced generic miniboss HUD labels with per-boss names for clearer arena readability
+009	keep	content	added Level 8 Final Audit Freeway with a fresh late-game enemy gauntlet and tougher Tax Beast finale
+010	keep	boss-flow	gave Level 8 a unique final-audit arena lock-in callout so the new finale reads as a distinct last encounter
+011	keep	content	added Level 9 Executive Exception as a new glitch finale with an expanded mixed gauntlet and tougher Glitch Lord capstone
+012	keep	content	added Level 10 Boardroom Breakdown with a longer late-game gauntlet and 28 HP Tax Beast finale
+013	keep	boss-readability	gave Level 10 bespoke boardroom arena and finale messaging, then fixed a syntax regression caught by node --check
